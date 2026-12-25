@@ -1,0 +1,5 @@
+.claude/
+*.csv
+*.xlsx
+*.xls
+.env
