@@ -1,5 +1,7 @@
 # Ask My Data
 
+**Live app:** https://ganesh891928.github.io/ask-my-data/
+
 Upload a CSV, Excel or JSON file, understand it, and ask questions in plain English.
 
 - Plain-English data summary and suggested questions
